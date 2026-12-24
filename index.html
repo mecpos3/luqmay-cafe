@@ -432,3 +432,52 @@ function exportMenuEdits(){const data=localStorage.getItem('luqmayMenuEdits')||'
 </script>
 
 </body></html>
+
+/* Mobile hero overlay spacing fix — preserves desktop layout and existing design */
+@media (max-width: 600px) {
+  .hero-art {
+    position: relative;
+    display: block;
+    min-height: 360px;
+    height: 360px;
+    overflow: hidden;
+    isolation: isolate;
+  }
+  .hero-art .sticker {
+    position: absolute;
+    top: 14px;
+    right: 14px;
+    left: auto;
+    bottom: auto;
+    width: 82px;
+    height: 82px;
+    min-width: 82px;
+    box-sizing: border-box;
+    padding: 8px;
+    font-size: 10px;
+    line-height: 1.2;
+    z-index: 3;
+  }
+  .hero-art .float-note {
+    position: absolute;
+    left: 14px;
+    right: auto;
+    bottom: 14px;
+    top: auto;
+    width: auto;
+    max-width: calc(100% - 28px);
+    box-sizing: border-box;
+    padding: 10px 13px;
+    font-size: 14px;
+    line-height: 1.3;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    z-index: 3;
+  }
+  .hero-art .float-note small {
+    display: block;
+    margin-top: 4px;
+    font-size: 12px;
+    line-height: 1.3;
+  }
+}
